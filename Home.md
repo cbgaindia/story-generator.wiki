@@ -14,3 +14,6 @@ As of now, expenditure indicators for 26 states (including Delhi) and for 12 sec
 
 ## Contributing
 - Fork and submit pull requests (standard GitHub OSS house rules)
+
+## Note
+We are in process of the building the wiki. It should be fully prepared in the coming three weeks. 
