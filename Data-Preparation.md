@@ -12,30 +12,4 @@ As of now, expenditure side indicators for 26 states (including Delhi ) and for 
 In the next phase Municipal Corporation data can be brought under the ambit of Story Generator as well. In that direction, maybe you can mention that creation of standard templates will enable such comparison across municipal corporations or further down. So, in some sense, this will be like a harmony between budget knowlegde (in creating templates) and technology (in integrating this standardised database into a visual form).
 
 ## Data format of the Dataset and the conversion required
-The initial dataset is prepared in CSV. While Javascript supports methods to read CSV file, the structure in which it would read would not be suitable for the App. Thus munging would be required to make it ingest-able for visualization. The dataset is munged to JSON using a Python Script. The JSON data contains an array of objects with each object representing the Sector. The sector contains indicators. The indicator contains State Data. Each State data contains Budget Attributes. These budget attributes contain the fiscal year and their corresponding values. The following contains the top level object with its attributes and sub-attributes.
-
-`{
-   "sector": "Sector",
-  	"subIndicators": [{
-	  "stateFigures": [{
-	     "state": "State Name",
-		"figures": {
-		"A": [{
-	         "Fiscal Year": "Value"
-		     }, {
-	         "Fiscal Year2": "Value2"
-		}],				
-               "BE": [{
-	         "Fiscal Year": "Value"
-		     }, {
-	         "Fiscal Year2": "Value2"
-		}],,
-		"RE":[{
-	         "Fiscal Year": "Value"
-		     }, {
-	         "Fiscal Year2": "Value2"
-		}],			
-            }}, 
-	…
-	…
-     }`
+The initial dataset is prepared in CSV. While Javascript supports methods to read CSV file, the structure in which it would read would not be suitable for the App. Thus munging would be required to make it ingest-able for visualization. The dataset is munged to JSON using a Python Script. The JSON data contains an array of objects with each object representing the Sector. The sector contains indicators. The indicator contains State Data. Each State data contains Budget Attributes. These budget attributes contain the fiscal year and their corresponding values. 
